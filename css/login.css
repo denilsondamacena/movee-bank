@@ -1,0 +1,84 @@
+/* ============================================================
+   MOVEE BANK - LOGIN (login.html)
+   ============================================================ */
+body {
+  background-color: #f4f8fc;
+  color: #1a202c;
+  min-height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;
+}
+body.high-contrast { background-color: #000; color: #fff; }
+body.high-contrast .login-box, body.high-contrast .a11y-widget { background: #000; border-color: #fff; color: #fff; }
+body.high-contrast .bg-particles { display: none; }
+body.high-contrast .input-group input { background: #000; color: #fff; border-color: #fff; }
+body.high-contrast .logo { color: #fff; }
+
+/* Partículas de cores flutuando */
+.bg-particles { position: absolute; width: 100%; height: 100%; z-index: -1; overflow: hidden; }
+.particle { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.5; animation: moveParticles 20s infinite alternate cubic-bezier(0.4, 0, 0.2, 1); }
+
+.p-1 { top: -10%; left: -10%; width: 40vw; height: 40vw; background: #106EBE; animation-duration: 25s; }
+.p-2 { bottom: -10%; right: -10%; width: 50vw; height: 50vw; background: #0FFCBE; animation-duration: 20s; animation-direction: alternate-reverse; }
+.p-3 { top: 40%; left: 60%; width: 30vw; height: 30vw; background: #60a5fa; animation-duration: 30s; opacity: 0.3; }
+.p-4 { bottom: 20%; left: 10%; width: 25vw; height: 25vw; background: #34d399; animation-duration: 22s; opacity: 0.4; }
+
+@keyframes moveParticles {
+  0% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(15vw, 10vh) scale(1.2); }
+  66% { transform: translate(-10vw, 20vh) scale(0.8); }
+  100% { transform: translate(20vw, -15vh) scale(1.1); }
+}
+
+/* Caixa de login (glassmorphism) */
+.login-box {
+  width: 100%; max-width: 420px; padding: 50px 40px; border-radius: 24px;
+  background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border: 1px solid #ffffff; box-shadow: 0 30px 60px rgba(16, 110, 190, 0.15);
+  text-align: center; transform: translateY(30px); opacity: 0; animation: slideUp 0.8s forwards ease-out;
+  max-height: 100vh; overflow-y: auto;
+}
+@keyframes slideUp { to { transform: translateY(0); opacity: 1; } }
+
+.logo { font-family: 'Outfit'; font-size: 36px; font-weight: 800; color: #061e36; text-decoration: none; margin-bottom: 40px; display: inline-block; }
+.logo span { color: #106EBE; }
+.panel-title { font-family: 'Outfit'; font-size: 1.4rem; color: #061e36; margin: -20px 0 25px; }
+body.high-contrast .panel-title { color: #fff; }
+
+.input-group { position: relative; margin-bottom: 25px; text-align: left; }
+.input-group input {
+  width: 100%; padding: 18px 20px; background: #ffffff; border: 1px solid #cbd5e1;
+  border-radius: 12px; color: #1a202c; font-size: 16px; outline: none; transition: 0.3s;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+}
+.input-group input:focus { border-color: #106EBE; box-shadow: 0 0 0 3px rgba(16, 110, 190, 0.2); }
+.input-group input::placeholder { color: #94a3b8; }
+.input-group input.invalid { border-color: #ef4444; }
+
+.form-msg { text-align: left; font-size: 13px; font-weight: 500; margin: -10px 0 15px 4px; line-height: 1.4; }
+.form-msg:empty { display: none; }
+.form-msg.error { color: #ef4444; }
+.form-msg.success { color: #059669; }
+.form-msg.info { color: #106EBE; }
+
+.btn-login {
+  width: 100%; padding: 16px; background: #106EBE; color: #fff; font-size: 16px; font-weight: 600;
+  border: none; border-radius: 12px; cursor: pointer; transition: 0.3s; margin-top: 10px;
+}
+.btn-login:hover { background: #0FFCBE; color: #061e36; box-shadow: 0 5px 20px rgba(15,252,190,0.4); }
+.btn-login:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.footer-links { margin-top: 30px; font-size: 14px; }
+.footer-links a, .link-btn { color: #64748b; text-decoration: none; transition: 0.2s; font-weight: 500; background: none; border: none; cursor: pointer; font-size: 14px; }
+.footer-links a:hover, .link-btn:hover { color: #106EBE; }
+.footer-links p { margin-bottom: 10px; color: #64748b; }
+.footer-links a.link-strong { color: #106EBE; font-weight: 700; }
+
+.back-home { position: absolute; top: 30px; left: 40px; color: #64748b; text-decoration: none; display: flex; align-items: center; gap: 8px; font-weight: 500; transition: 0.2s; }
+.back-home:hover { color: #106EBE; }
+.back-home svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  .login-box { padding: 40px 25px; border-radius: 0; min-height: 100vh; }
+  .back-home { left: 20px; top: 15px; }
+}
