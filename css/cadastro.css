@@ -1,0 +1,117 @@
+/* ============================================================
+   MOVEE BANK - CADASTRO (cadastro.html)
+   ============================================================ */
+:root { --input-border: #cbd5e1; }
+
+body { background-color: #f8fafc; display: flex; height: 100vh; overflow: hidden; }
+h1, h2, h3 { font-family: 'Outfit', sans-serif; }
+
+/* Alto contraste */
+body.high-contrast { background-color: #000; color: #fff; }
+body.high-contrast .onboarding-form, body.high-contrast .step, body.high-contrast .a11y-widget { background: #000; color: #fff; border-color: #fff; }
+body.high-contrast .brand-glow { display: none; }
+body.high-contrast .step h2 { color: #fff; }
+
+/* ================= BRANDING E LUZES DINÂMICAS ================= */
+.onboarding-brand { flex: 1; background: linear-gradient(135deg, var(--movee-azul-escuro) 0%, var(--movee-azul) 100%); color: #fff; padding: 60px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; }
+
+.brand-glow { position: absolute; border-radius: 50%; filter: blur(90px); animation: moveGlow 12s infinite alternate ease-in-out; }
+.glow-top { top: -10%; left: -10%; width: 500px; height: 500px; background: var(--movee-menta); opacity: 0.4; }
+.glow-bottom { bottom: -10%; right: -10%; width: 600px; height: 600px; background: #60a5fa; opacity: 0.3; animation-delay: -6s; animation-direction: alternate-reverse; }
+
+@keyframes moveGlow {
+  0% { transform: scale(0.8) translate(0, 0); opacity: 0.3; }
+  50% { transform: scale(1.1) translate(10%, 15%); opacity: 0.5; }
+  100% { transform: scale(1.3) translate(-5%, 5%); opacity: 0.7; }
+}
+
+.brand-logo { font-family: 'Outfit'; font-size: 36px; font-weight: 800; color: #fff; text-decoration: none; z-index: 10; }
+.brand-logo span { color: var(--movee-menta); }
+.brand-content { z-index: 10; max-width: 450px; }
+.brand-content h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 20px; }
+.brand-content p { font-size: 1.1rem; color: #cbd5e1; line-height: 1.6; }
+
+/* ================= FORMULÁRIO ================= */
+.onboarding-form { flex: 1; background-color: #fff; display: flex; flex-direction: column; position: relative; z-index: 10; transition: background-color 0.3s; overflow-y: auto; }
+.form-header { padding: 40px 60px; display: flex; justify-content: flex-end; }
+.btn-voltar { color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 14px; display: flex; align-items: center; gap: 8px; transition: 0.2s; }
+.btn-voltar:hover { color: var(--movee-azul); }
+.btn-voltar svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.form-container {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: flex-start; /* evita cortar o topo/esquerda em ecrãs curtos */
+  justify-content: center;
+  padding: 24px 60px 60px;
+}
+
+.step-wrapper {
+  width: 100%;
+  max-width: 400px;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.step-track {
+  display: flex;
+  width: 400%;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translate3d(0, 0, 0);
+}
+
+.step {
+  flex: 0 0 25%;
+  width: 25%;
+  max-width: 25%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding-right: 0;
+}}.step h2 { font-size: 2rem; color: var(--movee-azul-escuro); margin-bottom: 10px; }
+.step p { color: var(--text-muted); margin-bottom: 30px; font-size: 1rem; line-height: 1.5; }
+.step-success-title { color: var(--movee-menta); font-size: 3rem; margin-bottom: 20px; }
+.step .account-info { font-weight: 600; color: var(--movee-azul-escuro); }
+
+.toggle-container { display: flex; background: #f1f5f9; border-radius: 12px; padding: 4px; margin-bottom: 25px; }
+.toggle-btn { flex: 1; text-align: center; padding: 10px; border-radius: 8px; font-weight: 600; font-size: 14px; color: var(--text-muted); cursor: pointer; transition: 0.3s; border: none; background: transparent; }
+.toggle-btn.active { background: #fff; color: var(--movee-azul-escuro); box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+
+.input-group { position: relative; margin-bottom: 25px; }
+.input-group input { width: 100%; padding: 20px 15px 10px; border: 2px solid var(--input-border); border-radius: 12px; font-size: 16px; color: var(--text-dark); background: transparent; transition: all 0.3s ease; outline: none; }
+.input-group label { position: absolute; top: 18px; left: 15px; color: var(--text-muted); font-size: 16px; transition: all 0.2s ease; pointer-events: none; }
+.input-group input:focus, .input-group input:not(:placeholder-shown) { border-color: var(--movee-azul); }
+.input-group input:focus + label, .input-group input:not(:placeholder-shown) + label { top: 6px; font-size: 12px; font-weight: 600; color: var(--movee-azul); }
+.input-group input.invalid { border-color: #ef4444; }
+
+/* Mensagens de validação */
+.field-error { color: #ef4444; font-size: 13px; font-weight: 500; margin: -17px 0 18px 4px; line-height: 1.4; }
+.field-error:empty { display: none; }
+.pw-rules { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; margin: -10px 0 20px 4px; }
+.pw-rules li { font-size: 12px; color: var(--text-muted); transition: 0.2s; }
+.pw-rules li::before { content: '○ '; }
+.pw-rules li.ok { color: #059669; }
+.pw-rules li.ok::before { content: '● '; }
+.check-row { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--text-muted); line-height: 1.5; margin-bottom: 18px; cursor: pointer; }
+.check-row input { margin-top: 3px; accent-color: var(--movee-azul); }
+.check-row a { color: var(--movee-azul); font-weight: 600; }
+
+.btn-primary { width: 100%; padding: 16px; background-color: var(--movee-azul); color: #fff; border: none; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+.btn-primary:hover { background-color: var(--movee-azul-escuro); }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+.btn-secondary { width: 100%; padding: 16px; background-color: transparent; color: var(--text-muted); border: none; font-size: 14px; font-weight: 600; cursor: pointer; margin-top: 10px; transition: 0.3s; }
+.btn-secondary:hover { color: var(--movee-azul-escuro); }
+
+.progress-bar { display: flex; gap: 8px; margin-bottom: 30px; }
+.progress-dot { height: 6px; flex: 1; border-radius: 4px; background: #e2e8f0; transition: 0.4s; }
+.progress-dot.active { background: var(--movee-azul); }
+.progress-dot.completed { background: var(--movee-menta); }
+
+@media (max-width: 900px) {
+  body { flex-direction: column; overflow-y: auto; height: auto; min-height: 100vh; }
+  .onboarding-brand { padding: 40px 30px; flex: none; min-height: 350px; }
+  .brand-content h1 { font-size: 2.5rem; }
+  .onboarding-form { flex: 1; border-radius: 30px 30px 0 0; margin-top: -30px; overflow-y: visible; }
+  .form-container { padding: 0 30px 40px; margin-top: 20px; }
+  .form-header { padding: 25px 30px 0; }
+}
