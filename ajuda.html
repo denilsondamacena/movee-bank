@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Central de Ajuda - Movee</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/institucional.css">
+</head>
+
+<body>
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <div class="a11y-widget" role="toolbar" aria-label="Ferramentas de acessibilidade">
+    <button type="button" class="a11y-btn" data-a11y="contrast" title="Alto Contraste"
+      aria-label="Alternar alto contraste" aria-pressed="false">◐</button>
+    <button type="button" class="a11y-btn" data-a11y="font-up" title="Aumentar Fonte"
+      aria-label="Aumentar fonte">A+</button>
+    <button type="button" class="a11y-btn" data-a11y="font-down" title="Diminuir Fonte"
+      aria-label="Diminuir fonte">A-</button>
+  </div>
+  <div class="background-glows" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">Movee<span>.</span></a>
+      <a href="index.html" class="header__back-link"><svg viewBox="0 0 24 24">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg> Voltar ao Início</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-hero">
+      <div class="container">
+        <h1>Central de Ajuda</h1>
+        <p>Respostas rápidas para as dúvidas mais comuns sobre a sua conta Movee.</p>
+      </div>
+    </section>
+
+    <section class="doc-body">
+      <div class="container">
+
+        <article class="doc-card" id="ajuda">
+          <h2>Perguntas frequentes</h2>
+          <details>
+            <summary>Como abro minha conta?</summary>
+            <p>Acesse <a href="cadastro.html">Abra sua conta</a>, informe seu CPF ou CNPJ, nome, e-mail e crie uma senha
+              forte.</p>
+          </details>
+          <details>
+            <summary>Esqueci minha senha. O que faço?</summary>
+            <p>Na tela de <a href="login.html">login</a>, clique em "Esqueceu sua senha?" e siga as instruções.</p>
+          </details>
+          <details>
+            <summary>Quais são as tarifas?</summary>
+            <p>A conta Pessoa Física não tem tarifa de manutenção, o cartão base não tem anuidade e o Pix é gratuito.
+            </p>
+          </details>
+          <details>
+            <summary>Como faço um Pix?</summary>
+            <p>No painel, clique em "Transferir Pix", informe a chave do recebedor e o valor, e confirme a operação.</p>
+          </details>
+          <details>
+            <summary>Como bloqueio meu cartão?</summary>
+            <p>No painel, abra "Meus Cartões" e escolha "Bloquear Cartão Temporariamente". Você pode desbloquear quando
+              quiser.</p>
+          </details>
+          <details>
+            <summary>Minha conta foi bloqueada por tentativas de acesso. E agora?</summary>
+            <p>Por segurança, o acesso é suspenso por alguns minutos após várias tentativas inválidas. Aguarde e tente
+              novamente.</p>
+          </details>
+        </article>
+
+        <article class="doc-card" id="ouvidoria">
+          <h2>Ouvidoria</h2>
+          <p>Se você já recorreu ao nosso atendimento e não ficou satisfeito, a Ouvidoria está à disposição para
+            analisar o seu caso.</p>
+          <ul>
+            <li>Telefone: (11) 0000-0000</li>
+            <li>E-mail: movee@mail.com</li>
+            <li>Horário de atendimento: seg–sex das 9h às 18h</li>
+          </ul>
+        </article>
+
+        <article class="doc-card" id="imprensa">
+          <h2>Imprensa</h2>
+          <p>Jornalistas e veículos de comunicação podem entrar em contato com a nossa equipe de comunicação.</p>
+          <ul>
+            <li>E-mail: movee-imprensa@mail.com</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/global.js"></script>
+</body>
+
+</html>
