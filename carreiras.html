@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vagas abertas no Movee. Venha construir o futuro financeiro.">
+  <title>Trabalhe Conosco - Carreiras Movee</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/carreiras.css">
+</head>
+<body>
+
+  <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+  <div class="a11y-widget" role="toolbar" aria-label="Ferramentas de acessibilidade">
+    <button type="button" class="a11y-btn" data-a11y="contrast" title="Alto Contraste" aria-label="Alternar alto contraste" aria-pressed="false">◐</button>
+    <button type="button" class="a11y-btn" data-a11y="font-up" title="Aumentar Fonte" aria-label="Aumentar fonte">A+</button>
+    <button type="button" class="a11y-btn" data-a11y="font-down" title="Diminuir Fonte" aria-label="Diminuir fonte">A-</button>
+  </div>
+  <div class="background-glows" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">Movee<span>.</span></a>
+      <a href="index.html" class="header__back-link"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg> Voltar ao Início</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="container">
+        <h1>Vem construir o <span class="text-gradient">futuro financeiro.</span></h1>
+        <p>Procuramos mentes inquietas e apaixonadas por tecnologia para desafiar o status quo. Se você quer impactar milhões de pessoas através de código, design e negócios, seu lugar é aqui.</p>
+      </div>
+    </section>
+
+    <section class="jobs-section">
+      <div class="container">
+
+        <div class="filter-bar reveal">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" id="searchInput" placeholder="Buscar por cargo ou palavra-chave..." aria-label="Buscar vagas" maxlength="60">
+          </div>
+          <div class="category-filters">
+            <button type="button" class="filter-btn active" data-category="Todos">Todas as Vagas</button>
+            <button type="button" class="filter-btn" data-category="Tecnologia">Tecnologia</button>
+            <button type="button" class="filter-btn" data-category="Negócios">Negócios</button>
+            <button type="button" class="filter-btn" data-category="Atendimento">Atendimento</button>
+          </div>
+        </div>
+
+        <div class="jobs-grid" id="jobsGrid">
+          <div class="job-card reveal" data-category="Tecnologia">
+            <div class="job-info">
+              <h3>Engenheiro de Software Sênior (Node.js)</h3>
+              <div class="job-meta"><span class="job-tag">Tecnologia</span><span>Remoto (Brasil)</span><span>CLT</span></div>
+            </div>
+            <button type="button" class="btn-apply">Ver Detalhes</button>
+          </div>
+
+          <div class="job-card reveal" data-category="Tecnologia">
+            <div class="job-info">
+              <h3>Desenvolvedor Front-end Pleno (React/Vue)</h3>
+              <div class="job-meta"><span class="job-tag">Tecnologia</span><span>Híbrido (São Paulo)</span><span>CLT</span></div>
+            </div>
+            <button type="button" class="btn-apply">Ver Detalhes</button>
+          </div>
+
+          <div class="job-card reveal" data-category="Negócios">
+            <div class="job-info">
+              <h3>Product Manager (Contas PJ)</h3>
+              <div class="job-meta"><span class="job-tag">Negócios</span><span>Híbrido (São Paulo)</span><span>CLT</span></div>
+            </div>
+            <button type="button" class="btn-apply">Ver Detalhes</button>
+          </div>
+
+          <div class="job-card reveal" data-category="Atendimento">
+            <div class="job-info">
+              <h3>Analista de Experiência do Cliente</h3>
+              <div class="job-meta"><span class="job-tag">Atendimento</span><span>Remoto (Brasil)</span><span>CLT</span></div>
+            </div>
+            <button type="button" class="btn-apply">Ver Detalhes</button>
+          </div>
+        </div>
+
+        <div class="no-jobs" id="noJobsMsg">
+          Nenhuma vaga encontrada para esta busca. Tente outras palavras ou categorias.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE VAGAS -->
+  <div id="jobModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="m-title" aria-hidden="true">
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fechar">×</button>
+      <h3 class="modal-title" id="m-title">Título da Vaga</h3>
+      <div class="modal-tags" id="m-tags"></div>
+
+      <div class="modal-body">
+        <h4>Sobre a vaga</h4>
+        <p>No Movee, estamos revolucionando a forma como as pessoas lidam com o dinheiro. Buscamos profissionais apaixonados por inovação para integrar nosso time e construir soluções financeiras de alto impacto.</p>
+
+        <h4>O que você vai fazer</h4>
+        <ul>
+          <li>Desenvolver, manter ou gerenciar produtos escaláveis e seguros.</li>
+          <li>Colaborar diretamente com times multidisciplinares (Design, Produto, Engenharia).</li>
+          <li>Propor melhorias contínuas que impactem a vida de milhões de clientes.</li>
+        </ul>
+
+        <h4>O que oferecemos</h4>
+        <ul>
+          <li>Pacote de remuneração competitivo com o mercado.</li>
+          <li>Vale Refeição / Vale Alimentação flexível.</li>
+          <li>Plano de Saúde e Odontológico 100% custeado pela empresa.</li>
+          <li>Auxílio Home Office, apoio a bem-estar e verba para educação.</li>
+        </ul>
+      </div>
+
+      <form class="apply-form" id="apply-form" novalidate autocomplete="off">
+        <h4>Candidate-se</h4>
+        <label for="ap-nome">Nome completo</label>
+        <input type="text" id="ap-nome" maxlength="100" required>
+        <label for="ap-email">E-mail</label>
+        <input type="email" id="ap-email" maxlength="254" required>
+        <label for="ap-link">Link do currículo ou LinkedIn (https://...)</label>
+        <input type="url" id="ap-link" maxlength="300" placeholder="https://" required>
+        <label for="ap-msg">Mensagem (opcional)</label>
+        <textarea id="ap-msg" maxlength="500"></textarea>
+        <div class="form-msg" id="apply-msg" role="alert"></div>
+        <button type="submit" class="modal-btn">Candidatar-se para a vaga</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/carreiras.js"></script>
+</body>
+</html>
