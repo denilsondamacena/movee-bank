@@ -1,0 +1,26 @@
+/* ============================================================
+   MOVEE BANK - PÁGINAS INSTITUCIONAIS (termos.html e ajuda.html)
+   ============================================================ */
+.doc-hero { padding: 80px 0 30px; text-align: center; }
+.doc-hero h1 { font-size: 3rem; color: var(--movee-azul-escuro); margin-bottom: 15px; }
+.doc-hero p { font-size: 1.1rem; color: var(--text-muted); max-width: 700px; margin: 0 auto; line-height: 1.6; }
+
+.doc-body { padding: 30px 0 100px; }
+.doc-card { max-width: 820px; margin: 0 auto 30px; background: #fff; border: 1px solid #e2e8f0; border-radius: 20px; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); scroll-margin-top: 100px; }
+.doc-card h2 { font-size: 1.8rem; color: var(--movee-azul-escuro); margin-bottom: 20px; }
+.doc-card h3 { font-size: 1.2rem; color: var(--movee-azul-escuro); margin: 24px 0 8px; }
+.doc-card p, .doc-card li { color: var(--text-muted); line-height: 1.7; font-size: 1rem; margin-bottom: 12px; }
+.doc-card ul { padding-left: 22px; }
+.doc-card a { color: var(--movee-azul); font-weight: 600; }
+
+.doc-card details { border-bottom: 1px solid #e2e8f0; padding: 16px 0; }
+.doc-card details:last-of-type { border-bottom: none; }
+.doc-card summary { cursor: pointer; font-weight: 600; color: var(--movee-azul-escuro); font-size: 1.05rem; }
+.doc-card details p { margin-top: 12px; margin-bottom: 0; }
+
+body.high-contrast .doc-card { background: #000 !important; border-color: #fff !important; }
+
+@media (max-width: 900px) {
+  .doc-hero h1 { font-size: 2.2rem; }
+  .doc-card { padding: 25px; }
+}
