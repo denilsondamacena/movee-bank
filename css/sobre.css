@@ -1,0 +1,62 @@
+/* ============================================================
+   MOVEE BANK - SOBRE (sobre.html) - TEMA ESCURO
+   ============================================================ */
+:root {
+  --movee-azul-escuro: #030a13;
+  --movee-azul-medio: #0a192f;
+  --text-light: #e2e8f0;
+  --text-muted: #94a3b8;
+}
+
+body { background-color: var(--movee-azul-escuro); color: var(--text-light); }
+h1, h2, h3, h4 { color: #fff; }
+.text-gradient { background: linear-gradient(90deg, var(--movee-menta), #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+/* Fundo */
+.glow { filter: blur(150px); opacity: 0.25; }
+.glow-1 { top: 10%; left: -10%; width: 40vw; height: 40vw; animation-duration: 20s; }
+.glow-2 { bottom: -10%; right: 10%; width: 50vw; height: 50vw; animation-duration: 20s; animation-direction: alternate; animation-delay: -5s; }
+@keyframes ambientMovement { 0% { transform: translate(0, 0) scale(1); } 100% { transform: translate(5vw, -5vh) scale(1.2); } }
+
+/* Acessibilidade (widget permanece claro) */
+.a11y-btn { color: #061e36; }
+.a11y-btn:hover { background: #f8fafc; }
+body.high-contrast { background-color: #000; color: #fff; }
+body.high-contrast .stat-card { background: #000 !important; border-color: #fff !important; color: #fff; }
+
+/* Header escuro */
+.header { background: rgba(3, 10, 19, 0.8); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(255,255,255,0.05); }
+.header__logo { color: #fff; }
+.header__back-link { color: var(--text-muted); }
+.header__back-link:hover { color: var(--movee-menta); }
+
+/* Hero */
+.tech-hero { padding: 120px 0 80px; text-align: center; position: relative; }
+.tech-hero h1 { font-size: 4.5rem; font-weight: 900; letter-spacing: -2px; margin-bottom: 20px; }
+.tech-hero p { font-size: 1.25rem; color: var(--text-muted); max-width: 750px; margin: 0 auto; line-height: 1.6; }
+
+/* História */
+.story-content { padding: 60px 0 100px; }
+.story-text-block { max-width: 800px; margin: 0 auto; }
+.story-text-block p { font-size: 1.15rem; color: var(--text-light); line-height: 1.8; margin-bottom: 25px; }
+.story-quote { border-left: 4px solid var(--movee-menta); padding-left: 24px; margin: 40px 0; font-size: 1.4rem; font-family: 'Outfit'; font-weight: 500; color: #fff; font-style: italic; }
+
+/* Bento grid */
+.tech-stats { padding: 60px 0 120px; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.stat-card { background: rgba(10, 25, 47, 0.5); backdrop-filter: blur(10px); border: 1px solid rgba(15, 252, 190, 0.1); border-radius: 20px; padding: 40px; transition: transform 0.3s; position: relative; overflow: hidden; }
+.stat-card:hover { transform: translateY(-10px); border-color: var(--movee-menta); box-shadow: 0 10px 40px rgba(15, 252, 190, 0.1); }
+.stat-value { font-size: 3.5rem; font-family: 'Outfit'; font-weight: 800; color: #fff; margin-bottom: 10px; }
+.stat-value span { color: var(--movee-menta); }
+.stat-title { font-size: 1.2rem; color: var(--text-light); margin-bottom: 15px; }
+.stat-desc { color: var(--text-muted); line-height: 1.6; font-size: 0.95rem; }
+.stat-card--d1 { transition-delay: 0.1s; }
+.stat-card--d2 { transition-delay: 0.2s; }
+
+/* Footer em tom mais escuro */
+.footer { background-color: #01060b; border-top: 1px solid rgba(255,255,255,0.05); }
+.social-icon:hover svg { fill: #01060b; }
+
+@media (max-width: 900px) {
+  .tech-hero h1 { font-size: 3.5rem; }
+}
