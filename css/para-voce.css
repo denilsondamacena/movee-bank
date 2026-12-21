@@ -1,0 +1,98 @@
+/* ============================================================
+   MOVEE BANK - PÁGINA "PESSOA FÍSICA" (para-voce.html)
+   ============================================================ */
+.header__logo { letter-spacing: -0.5px; }
+
+.page-hero { background: linear-gradient(135deg, var(--movee-azul-escuro) 0%, var(--movee-azul) 100%); }
+.page-hero::after { background: var(--movee-menta); }
+.page-hero p { color: #cbd5e1; max-width: 600px; }
+
+.feature-list svg { stroke: var(--movee-menta); }
+
+/* CARTÃO DE CRÉDITO CSS */
+.card-wrapper { display: flex; justify-content: center; position: relative; height: 450px; align-items: center; }
+.movee-card {
+  width: 380px; height: 240px; border-radius: 16px;
+  background: linear-gradient(135deg, var(--movee-azul) 0%, var(--movee-azul-escuro) 100%);
+  box-shadow: 0 20px 40px rgba(6, 30, 54, 0.3); padding: 25px; color: #fff; display: flex; flex-direction: column; justify-content: space-between;
+  border: 1px solid rgba(15,252,190,0.3); transform: rotate(-5deg); transition: transform 0.4s;
+}
+.movee-card:hover { transform: rotate(0deg) scale(1.05); }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.card-logo { font-family: 'Outfit'; font-size: 22px; font-weight: 800; }
+.card-logo span { color: var(--movee-menta); }
+.card-contactless { font-size: 20px; font-weight: bold; transform: rotate(90deg); }
+.card-chip { width: 50px; height: 35px; background: #e2e8f0; border-radius: 6px; position: relative; overflow: hidden; opacity: 0.9; }
+.card-chip::after { content: ''; position: absolute; top: 12px; left: -10px; width: 70px; height: 1px; background: #94a3b8; box-shadow: 0 12px 0 #94a3b8; }
+.card-bottom { display: flex; justify-content: space-between; align-items: flex-end; }
+.card-name { font-size: 16px; text-transform: uppercase; letter-spacing: 2px; color: #cbd5e1; }
+.card-flag { width: 40px; height: 25px; border-radius: 50%; background: rgba(255,255,255,0.2); position: relative; }
+.card-flag::before { content: ''; position: absolute; left: 15px; width: 25px; height: 25px; border-radius: 50%; background: var(--movee-menta); opacity: 0.8; }
+/* IMAGEM DA INTERFACE DA CONTA / DASHBOARD */
+.dashboard-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(6, 30, 54, 0.12);
+  display: block;
+}
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .card-wrapper {
+    height: auto;
+    padding: 24px 0;
+  }
+
+  .movee-card {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    aspect-ratio: 380 / 240;
+    transform: none;
+  }
+
+  .movee-card:hover {
+    transform: scale(1.02);
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboard-img {
+    height: 240px;
+  }
+}
+.support-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+ 
+  object-fit: contain;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(6, 30, 54, 0.12);
+  display: block;
+}
+@media (max-width: 500px) {
+  .support-img {
+    height: 240px;
+  }
+}
+.chart-img {
+  width: 100%;
+  max-width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(6, 30, 54, 0.12);
+  display: block;
+}
+
+@media (max-width: 500px) {
+  .chart-img {
+    height: 240px;
+  }
+}
