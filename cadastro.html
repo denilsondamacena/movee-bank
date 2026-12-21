@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Abra sua conta - Movee</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/cadastro.css">
+</head>
+<body>
+
+  <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+  <div class="a11y-widget" role="toolbar" aria-label="Ferramentas de acessibilidade">
+    <button type="button" class="a11y-btn" data-a11y="contrast" title="Alto Contraste" aria-label="Alternar alto contraste" aria-pressed="false">◐</button>
+    <button type="button" class="a11y-btn" data-a11y="font-up" title="Aumentar Fonte" aria-label="Aumentar fonte">A+</button>
+    <button type="button" class="a11y-btn" data-a11y="font-down" title="Diminuir Fonte" aria-label="Diminuir fonte">A-</button>
+  </div>
+
+  <aside class="onboarding-brand">
+    <div class="brand-glow glow-top"></div>
+    <div class="brand-glow glow-bottom"></div>
+    <a href="index.html" class="brand-logo">Movee<span>.</span></a>
+    <div class="brand-content">
+      <h1>Pronto para assumir o controle?</h1>
+      <p>Em menos de 3 minutos, você abre sua conta digital gratuita e tem acesso a um ecossistema completo para o seu dinheiro render de verdade.</p>
+    </div>
+  </aside>
+
+  <main class="onboarding-form">
+    <header class="form-header">
+      <a href="index.html" class="btn-voltar"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg> Voltar ao site</a>
+    </header>
+
+    <div class="form-container">
+      <div class="step-wrapper">
+        <div class="progress-bar" aria-hidden="true">
+          <div class="progress-dot active" id="dot-1"></div>
+          <div class="progress-dot" id="dot-2"></div>
+          <div class="progress-dot" id="dot-3"></div>
+        </div>
+
+        <div class="step-track" id="stepTrack">
+          <!-- PASSO 1 -->
+          <form class="step" id="step-1" novalidate>
+            <h2>Qual é o seu documento?</h2>
+            <p>Selecione o tipo de conta que deseja abrir.</p>
+            <div class="toggle-container">
+              <button type="button" class="toggle-btn active" id="btn-cpf" aria-pressed="true">Para mim (CPF)</button>
+              <button type="button" class="toggle-btn" id="btn-cnpj" aria-pressed="false">Para Empresa (CNPJ)</button>
+            </div>
+            <div class="input-group">
+              <input type="text" id="doc_input" placeholder=" " maxlength="14" autocomplete="off" required>
+              <label id="doc_label" for="doc_input">CPF</label>
+            </div>
+            <div class="field-error" id="err-doc" role="alert"></div>
+            <button type="submit" class="btn-primary">Continuar</button>
+          </form>
+
+          <!-- PASSO 2 -->
+          <form class="step" id="step-2" novalidate>
+            <h2>Como podemos chamar você?</h2>
+            <p>Insira seu nome e seu melhor e-mail.</p>
+            <div class="input-group">
+              <input type="text" id="nome" placeholder=" " autocomplete="name" maxlength="120" required>
+              <label for="nome" id="nome-label">Nome Completo</label>
+            </div>
+            <div class="field-error" id="err-nome" role="alert"></div>
+            <div class="input-group">
+              <input type="email" id="email" placeholder=" " autocomplete="email" maxlength="254" required>
+              <label for="email">E-mail</label>
+            </div>
+            <div class="field-error" id="err-email" role="alert"></div>
+            <button type="submit" class="btn-primary">Continuar</button>
+            <button type="button" class="btn-secondary" data-prev="1">Voltar</button>
+          </form>
+
+          <!-- PASSO 3 -->
+          <form class="step" id="step-3" novalidate>
+            <h2>Crie sua senha</h2>
+            <p>Escolha uma senha forte para proteger sua conta.</p>
+            <div class="input-group">
+              <input type="password" id="senha" placeholder=" " autocomplete="new-password" maxlength="64" required>
+              <label for="senha">Senha</label>
+            </div>
+            <ul class="pw-rules" id="pw-rules">
+              <li data-rule="len">8 a 64 caracteres</li>
+              <li data-rule="upper">Letra maiúscula</li>
+              <li data-rule="lower">Letra minúscula</li>
+              <li data-rule="digit">Número</li>
+              <li data-rule="special">Caractere especial</li>
+              <li data-rule="nospace">Sem espaços</li>
+            </ul>
+            <div class="field-error" id="err-senha" role="alert"></div>
+            <div class="input-group">
+              <input type="password" id="senha2" placeholder=" " autocomplete="new-password" maxlength="64" required>
+              <label for="senha2">Confirmar senha</label>
+            </div>
+            <div class="field-error" id="err-senha2" role="alert"></div>
+            <label class="check-row">
+              <input type="checkbox" id="termos">
+              <span>Li e aceito os <a href="termos.html" target="_blank" rel="noopener">Termos de Uso e a Política de Privacidade</a>.</span>
+            </label>
+            <div class="field-error" id="err-termos" role="alert"></div>
+            <div class="field-error" id="err-geral" role="alert"></div>
+            <button type="submit" class="btn-primary" id="btn-create">Criar Conta</button>
+            <button type="button" class="btn-secondary" data-prev="2">Voltar</button>
+          </form>
+
+          <!-- PASSO 4 -->
+          <form class="step" id="step-4" novalidate>
+            <h2 class="step-success-title">Sucesso!</h2>
+            <p>Sua conta Movee foi criada. Use seu CPF/CNPJ e a senha cadastrada para acessar.</p>
+            <p class="account-info" id="success-account"></p>
+            <button type="button" class="btn-primary" id="btn-go-login">Acessar minha conta</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/global.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cadastro.js"></script>
+</body>
+</html>
