@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Movee - o banco digital que movimenta o seu futuro. Conta gratuita, cartão sem anuidade e investimentos.">
+  <title>Movee - O banco que movimenta a sua vida</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+  <!-- Acessibilidade -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <div class="a11y-widget" role="toolbar" aria-label="Ferramentas de acessibilidade">
+    <button type="button" class="a11y-btn" data-a11y="contrast" title="Alto Contraste"
+      aria-label="Alternar alto contraste" aria-pressed="false">◐</button>
+    <button type="button" class="a11y-btn" data-a11y="font-up" title="Aumentar Fonte"
+      aria-label="Aumentar fonte">A+</button>
+    <button type="button" class="a11y-btn" data-a11y="font-down" title="Diminuir Fonte"
+      aria-label="Diminuir fonte">A-</button>
+  </div>
+
+  <!-- Luzes de fundo animadas -->
+  <div class="background-glows" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">Movee<span>.</span></a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+      <label for="menu-toggle" class="mobile-menu-btn" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="header__nav" aria-label="Navegação principal">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="para-voce.html" class="header__nav-link">Pessoa Física <div class="arrow-down"></div></a>
+            <div class="header__submenu">
+              <a href="para-voce.html#conta" class="submenu-link">Conta Digital</a>
+              <a href="para-voce.html#cartoes" class="submenu-link">Cartão de Crédito</a>
+              <a href="para-voce.html#emprestimos" class="submenu-link">Empréstimos</a>
+              <a href="para-voce.html#investimentos" class="submenu-link">Investimentos</a>
+            </div>
+          </li>
+
+          <li class="header__nav-item">
+            <a href="para-empresas.html" class="header__nav-link">Pessoa Jurídica <div class="arrow-down"></div></a>
+            <div class="header__submenu">
+              <a href="para-empresas.html#conta" class="submenu-link">Conta PJ Gratuita</a>
+              <a href="para-empresas.html#maquininha" class="submenu-link">Maquininha Movee</a>
+              <a href="para-empresas.html#cobranca" class="submenu-link">Gestão de Cobranças</a>
+            </div>
+          </li>
+
+          <li class="header__nav-item"><a href="para-voce.html#cartoes" class="header__nav-link">Cartões</a></li>
+          <li class="header__nav-item"><a href="sobre.html" class="header__nav-link">Sobre o Movee</a></li>
+          <li class="header__nav-item"><a href="login.html" class="header__nav-link">Entrar</a></li>
+          <li><a href="cadastro.html" class="btn-abrir-conta">Abra sua conta</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <h1 class="hero__title">O banco que <span class="text-gradient">movimenta</span> o seu futuro.</h1>
+          <p class="hero__text">Sem taxas abusivas, sem filas. Abra sua conta digital em poucos minutos, receba seu
+            cartão sem anuidade e faça seu dinheiro render mais todos os dias.</p>
+          <a href="cadastro.html" class="btn-abrir-conta btn-hero">Abrir conta gratuita</a>
+        </div>
+
+        <div class="hero__visuals reveal">
+          <div class="hero__media">
+            <img
+              src="https://images.pexels.com/photos/7821899/pexels-photo-7821899.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="Cliente feliz utilizando o Movee Bank" class="hero__img" />
+
+            <!-- Cartão Movee em CSS -->
+            <div class="movee-card" aria-hidden="true">
+              <div class="card-top">
+                <div class="card-logo">Movee<span>.</span></div>
+                <div class="card-contactless">)))</div>
+              </div>
+              <div class="card-chip"></div>
+              <div class="card-bottom">
+                <div class="card-name">Denilson Damacena</div>
+                <div class="card-flag"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="services-stack-sec">
+      <div class="container">
+        <h2 class="section-title reveal">Serviços que fazem a diferença</h2>
+        <p class="section-subtitle reveal">Feito para descomplicar a sua rotina financeira.</p>
+
+        <div class="services-stack">
+          <div class="service-row reveal">
+            <div class="service-img-wrapper">
+              <img src="https://i.imgur.com/GomZJpz.jpeg" alt="Cartões inteligentes do Movee Bank sem anuidade"
+                class="service-img" />
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">Cartões Inteligentes</h3>
+              <p class="service-text">Peça seu cartão de crédito sem anuidade. Acompanhe os gastos em tempo real, ajuste
+                o limite quando quiser e gere cartões virtuais infinitos para compras online seguras.</p>
+              <a href="cadastro.html" class="service-link">Pedir meu cartão →</a>
+            </div>
+          </div>
+
+          <div class="service-row reveal">
+            <div class="service-img-wrapper">
+              <img src="https://i.imgur.com/OAZaSHy.jpeg" alt="Gráfico de acompanhamento de investimentos em um tablet"
+                class="service-img" />
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">Investimentos Automáticos</h3>
+              <p class="service-text">Faça o seu dinheiro trabalhar para você. CDBs que rendem diariamente acima da
+                poupança, com total liquidez e segurança garantida pelo FGC.</p>
+              <a href="cadastro.html" class="service-link">Começar a investir →</a>
+            </div>
+          </div>
+
+          <div class="service-row reveal">
+            <div class="service-img-wrapper">
+              <img src="https://i.imgur.com/GkGBVBE.jpeg" alt="Empresário recebendo pagamento" class="service-img" />
+            </div>
+            <div class="service-content">
+              <h3 class="service-title">Movee para Empresas</h3>
+              <p class="service-text">A gestão financeira que o seu CNPJ precisa. Conta digital 100% gratuita, emissão
+                de boletos ilimitados, Pix PJ e a maquininha Movee integrada direto no app.</p>
+              <a href="cadastro.html?tipo=pj" class="service-link">Abrir conta PJ →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APP SHOWCASE -->
+    <section class="app-showcase" id="app-showcase">
+      <div class="app-showcase-glow" id="showcase-glow"></div>
+
+      <div class="container app-grid">
+        <div class="mockup-container reveal">
+          <div class="phone-mockup" aria-hidden="true">
+            <div class="app-screen">
+              <div class="app-header">
+                <div class="app-logo">Movee<span>.</span></div>
+                <div class="app-profile"></div>
+              </div>
+              <div class="app-greeting">Olá, Denilson Damacena</div>
+              <div class="app-balance-card">
+                <div class="app-balance-label">Saldo em conta</div>
+                <div class="app-balance-value">R$ 13.189,36</div>
+                <div class="app-btn-pix">Área Pix</div>
+              </div>
+              <div class="app-section-title">Últimas transações</div>
+              <div class="app-list-item">
+                <div class="app-icon-circle"></div>
+                <div>
+                  <div class="app-text-line"></div>
+                </div>
+              </div>
+              <div class="app-list-item">
+                <div class="app-icon-circle"></div>
+                <div>
+                  <div class="app-text-line app-text-line--short"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="app-content reveal">
+          <h2>Seu dinheiro no seu controle.</h2>
+          <p>Um aplicativo desenhado para ser rápido e intuitivo. Sem menus difíceis, sem jargões financeiros
+            complicados. Tudo a um toque de distância.</p>
+          <p class="app-check">✔ Pix instantâneo e gratuito.</p>
+          <p class="app-check">✔ Categorização automática de gastos.</p>
+          <p class="app-check">✔ Atendimento humano direto no app.</p>
+          <a href="#baixar-app" class="btn-abrir-conta btn-app">Baixar Aplicativo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEGURANÇA -->
+    <section class="trust">
+      <div class="container trust-grid">
+        <div class="reveal">
+          <h2 class="section-title">Sua segurança é nossa prioridade.</h2>
+          <p class="trust-text">No Movee, protegemos seus dados com criptografia avançada e sistemas inteligentes
+            antifraude. A tranquilidade de um cofre digital, com a inovação que você precisa.</p>
+          <a href="termos.html#seguranca" class="trust-link">Ler nossa Política de Segurança →</a>
+        </div>
+        <div class="reveal">
+          <img src="https://i.imgur.com/3HcobK0.jpeg"
+            alt="Camadas de segurança digital e proteção antifraude do Movee Bank" class="trust-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+      <div class="container">
+        <h2 class="section-title reveal">Perguntas Frequentes</h2>
+        <div class="faq__item reveal">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            Como abrir minha conta Movee?
+            <div class="plus-icon"></div>
+          </div>
+          <div class="faq__answer">
+            <p>Para abrir sua conta digital, clique em "Abrir conta", informe seu CPF ou CNPJ, nome e e-mail e crie uma
+              senha forte. O processo leva menos de 3 minutos!</p>
+          </div>
+        </div>
+        <div class="faq__item reveal">
+          <div class="faq__question" role="button" tabindex="0" aria-expanded="false">
+            O Movee cobra alguma taxa?
+            <div class="plus-icon"></div>
+          </div>
+          <div class="faq__answer">
+            <p>A abertura e manutenção da conta Pessoa Física são totalmente gratuitas. Não cobramos mensalidade,
+              anuidades do cartão base ou tarifas para transferências Pix.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer" data-tagline="false"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/global.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>
