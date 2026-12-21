@@ -1,0 +1,89 @@
+/* ============================================================
+   MOVEE BANK - PÁGINA "PARA EMPRESAS" (para-empresas.html)
+   ============================================================ */
+.page-hero { background: linear-gradient(135deg, #020b14 0%, var(--movee-azul-escuro) 100%); }
+.page-hero::after { background: var(--movee-azul); }
+.page-hero p { color: #cbd5e1; max-width: 700px; }
+
+.feature-list svg { stroke: var(--movee-azul); }
+
+.pj-dashboard-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(6, 30, 54, 0.12);
+  display: block;
+}
+
+@media (max-width: 500px) {
+  .pj-dashboard-img {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+.pos-img-wrapper {
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.pos-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: 480px;
+  object-fit: contain;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(6, 30, 54, 0.12);
+  display: block;
+  margin: 0 auto;
+}
+
+@media (max-width: 500px) {
+  .pos-img-wrapper {
+    max-width: 100%;
+  }
+
+  .pos-img {
+    max-height: 400px;
+  }
+}
+
+.pj-charts-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: var(--bg-card);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(6, 30, 54, 0.12);
+  display: block;
+}
+
+@media (max-width: 500px) {
+  .pj-charts-img {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+.growth-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(6, 30, 54, 0.12);
+  display: block;
+}
+
+@media (max-width: 500px) {
+  .growth-img {
+    aspect-ratio: 4 / 3;
+  }
+}
